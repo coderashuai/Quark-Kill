@@ -22,6 +22,10 @@ Quark Kill 是面向 Android 夸克浏览器的第三方模块，支持按需开
 
 开发、测试、AI 辅助开发与后续版本适配均需要投入时间和成本。如果模块对你有帮助，欢迎用一瓶可乐的钱支持后续维护。赞助后请联系作者确认使用方式。
 
+| 微信支付 | 支付宝 |
+| :---: | :---: |
+| <img src="https://raw.githubusercontent.com/coderashuai/Quark-Kill/main/wechat.webp" alt="微信赞助二维码" width="280"> | <img src="https://raw.githubusercontent.com/coderashuai/Quark-Kill/main/alipay.webp" alt="支付宝赞助二维码" width="280"> |
+
 ## QQ 群维护
 
 模块更新、获取方式、使用交流及问题反馈统一通过 QQ 模块交流群进行。入群方式请联系作者。

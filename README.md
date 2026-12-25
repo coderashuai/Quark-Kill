@@ -16,6 +16,20 @@ Quark Kill 是面向 Android 夸克浏览器的第三方模块，支持按需开
 
 具体功能开关及适配范围以群内发布版本为准。
 
+## 界面展示
+
+Quark Kill 2.0 实机截图，支持按需精简界面，并通过独立开关自定义各项功能。
+
+| 极简首页 | 精简搜索页 | 快捷菜单 |
+| :---: | :---: | :---: |
+| <img src="screenshots/home.webp" alt="极简首页" width="240"> | <img src="screenshots/search.webp" alt="精简搜索页" width="240"> | <img src="screenshots/menu.webp" alt="快捷菜单" width="240"> |
+| 减少首页冗余入口 | 保留核心搜索功能 | 保留常用浏览工具 |
+
+| 设置入口 | 首页与导航控制 | 更多功能设置 |
+| :---: | :---: | :---: |
+| <img src="screenshots/settings.webp" alt="模块设置入口" width="240"> | <img src="screenshots/module-home.webp" alt="模块控制面板" width="240"> | <img src="screenshots/module-options.webp" alt="更多功能设置" width="240"> |
+| 在夸克设置中打开模块 | 独立控制首页及导航选项 | 支持播放提示、广告过滤及诊断设置 |
+
 ## 赞助使用
 
 模块由个人独立开发与维护。基础功能与赞助功能的具体范围以实际发布版本为准。

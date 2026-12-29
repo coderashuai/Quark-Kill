@@ -36,9 +36,9 @@ Quark Kill 2.0 实机截图，支持按需精简界面，并通过独立开关�
 
 开发、测试、AI 辅助开发与后续版本适配均需要投入时间和成本。如果模块对你有帮助，欢迎用一瓶可乐的钱支持后续维护。赞助后请联系作者确认使用方式。
 
-| 微信支付 | 支付宝 |
+| 微信赞赏 | 支付宝 |
 | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/coderashuai/Quark-Kill/main/wechat.webp" alt="微信赞助二维码" width="280"> | <img src="https://raw.githubusercontent.com/coderashuai/Quark-Kill/main/alipay.webp" alt="支付宝赞助二维码" width="280"> |
+| <img src="https://raw.githubusercontent.com/coderashuai/Quark-Kill/main/wechat.webp" alt="微信赞赏码" width="280"> | <img src="https://raw.githubusercontent.com/coderashuai/Quark-Kill/main/alipay.webp" alt="支付宝赞助二维码" width="280"> |
 
 ## QQ 群维护
 

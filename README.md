@@ -38,7 +38,7 @@ Quark Kill 2.0 实机截图，支持按需精简界面，并通过独立开关�
 
 | 微信赞赏 | 支付宝 |
 | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/coderashuai/Quark-Kill/main/wechat.webp" alt="微信赞赏码" width="280"> | <img src="https://raw.githubusercontent.com/coderashuai/Quark-Kill/main/alipay.webp" alt="支付宝赞助二维码" width="280"> |
+| <img src="https://raw.githubusercontent.com/coderashuai/Quark-Kill/main/wechat.webp" alt="微信赞赏码" width="280"> | <img src="https://raw.githubusercontent.com/coderashuai/Quark-Kill/main/alipay-qr.webp" alt="支付宝赞助二维码" width="280"> |
 
 ## QQ 群维护
 
